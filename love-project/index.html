@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Love Page</title>
+</head>
+
+<body style="text-align:center; background:pink; font-family:Arial;">
+
+<h2>Do you love me? 💖</h2>
+
+<br>
+
+<button onclick="showLove()">Yes</button>
+<button onclick="moveNo(this)">No</button>
+
+<script>
+function showLove() {
+  document.body.innerHTML = `
+    <h2>I knew it! ❤️</h2>
+    <img src="love.jpg" width="300">
+    <p>LOVE YOU DA KISHOREYYY❤️</P>
+      <p>ETHUKUM KAVALAPADATHA NA IRUKEN DADA❤️</P>
+  `;
+}
+
+function moveNo(btn) {
+  btn.style.position = "absolute";
+  btn.style.top = Math.random()*80 + "%";
+  btn.style.left = Math.random()*80 + "%";
+}
+</script>
+
+</body>
+</html>
+
+
+
+
